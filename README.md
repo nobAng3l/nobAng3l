@@ -10,9 +10,10 @@
 
 Analista de datos con experiencia en extracción, transformación y visualización de información para la toma de decisiones. Me gusta convertir datos crudos en algo que sirva para decidir.
 
-- 📍 Medellín, Colombia
+- 📍 Medellín, Colombia, en remoto para España
 - 🔍 Busco oportunidades en **Data Analytics, BI y Data Engineering**
-- ☁️ Ahora trabajo con **AWS** e **IBM SPSS Modeler**
+- ☁️ Ahora trabajo con **SQL Server en la nube**, sobre **AWS** y **AWS Lambda**
+- 📊 Antes trabajé con **IBM SPSS Modeler**
 - 🍩 Los datos me gustan como a Shinobu las donas
 
 <br clear="both">
@@ -80,6 +81,7 @@ Analista de datos con experiencia en extracción, transformación y visualizaci�
 
 <p>
 <img src="assets/chip-aws.svg" alt="AWS" height="38">
+<img src="assets/chip-lambda.svg" alt="AWS Lambda" height="38">
 <img src="assets/chip-azure.svg" alt="Azure" height="38">
 <img src="assets/chip-docker.svg" alt="Docker" height="38">
 </p>
