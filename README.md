@@ -30,8 +30,8 @@ Analista de datos con experiencia en extracción, transformación y visualizaci�
 <img src="assets/nivel-sqlserver.svg" alt="SQL Server 80%" width="132">
 <img src="assets/nivel-streamlit.svg" alt="Streamlit 70%" width="132">
 <img src="assets/nivel-postgresql.svg" alt="PostgreSQL 65%" width="132">
+<img src="assets/nivel-aws.svg" alt="AWS 65%" width="132">
 <img src="assets/nivel-spss.svg" alt="IBM SPSS Modeler 60%" width="132">
-<img src="assets/nivel-aws.svg" alt="AWS 50%" width="132">
 <img src="assets/nivel-sas.svg" alt="SAS 50%" width="132">
 <img src="assets/nivel-azure.svg" alt="Azure 40%" width="132">
 
