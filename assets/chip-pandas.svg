@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="38" viewBox="0 0 115 38" role="img" aria-label="Pandas">
+<rect x=".75" y=".75" width="113.5" height="36.5" rx="10" fill="#2a1d47" stroke="#4b3a73" stroke-width="1.5"/>
+<rect x="5" y="5" width="34" height="28" rx="7" fill="#fff6e3"/>
+<svg x="11.5" y="8.5" width="21.0" height="21.0" viewBox="0 0 128 128" color="#24292f"><path fill="#130754" d="M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z"/><path fill="#ffca00" d="M46.236 45.092h13.99v13.705h-13.99Z"/><path fill="#130754" d="M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z"/><path fill="#e70488" d="M68.245 69.011h13.99v13.705h-13.99Z"/><path fill="#130754" d="M90.248 0h13.99v96.554h-13.99Z"/></svg>
+<text x="48" y="24" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff6e3">Pandas</text>
+</svg>
